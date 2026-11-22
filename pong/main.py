@@ -41,6 +41,7 @@ while running:
     # fill the screen with a color to wipe away anything from last frame
     screen.fill("white")
 
+
     # RENDER YOUR GAME HERE
     if izq:
         plataforma.x -= plat_vell
@@ -65,7 +66,6 @@ while running:
         plataforma.x = 0
     if plataforma.x >= screen.size[0]-plataforma.width:
         plataforma.x = screen.size[0]-plataforma.width
-
 
     pygame.draw.rect(screen,"blue",plataforma)
     pygame.draw.rect(screen,"red",bola)
